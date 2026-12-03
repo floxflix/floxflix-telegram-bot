@@ -10,7 +10,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     --mount=type=cache,target=/root/.cache/go-build \
     CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/floxflix-bot ./cmd/floxflix-bot
 
-FROM alpine:3.22
+FROM alpine:latest
 
 RUN apk add --no-cache ca-certificates tzdata
 
