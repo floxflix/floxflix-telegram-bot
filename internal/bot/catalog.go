@@ -134,8 +134,8 @@ func (b *Bot) buildEpisode(sess session, videoPath string) Episode {
 		Status:                  catalogStatus,
 		SkipIntroDisplayMessage: setDefault(sess.SkipIntroDisplayMessage, "Skip Intro"),
 		IntroStartTime:          setDefault(sess.SkipIntroStartTime, "00:00:00"),
-		IntroEndTime:            setDefault(sess.SkipIntroStartTime, "00:00:00"),
-		NextEpisodeTime:         setDefault(sess.SkipIntroStartTime, "00:00:00"),
+		IntroEndTime:            setDefault(sess.SkipIntroEndTime, "00:00:00"),
+		NextEpisodeTime:         setDefault(sess.NextEpisode, "00:00:00"),
 	}
 }
 
